@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav-bar">
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-house"></i>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <a href="#">Search</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="library">
+                <div class="library-tab">
+                    <div id="library-logo" class="library-box"></div>
+                    <a href="#" id="library-name" class="library-box">Your library</a>
+                    <i class="fa-solid fa-plus"></i>
+                    <div class="library-next"></div>
+                </div>
+                <div class="library-box-suggestion">
+                    <div>Create your first playlist</div>
+                    <div>Its easy will help you</div>
+                    <button type="button" class="btn btn-light" id="button-1">Create playlist</button>
+                </div>
+                <div class="library-box-suggestion">
+                    <div>Lets find some podcast to follow</div>
+                    <div>We'll keep you updated on new episodes</div>
+                    <button type="button" class="btn btn-light" id="button-1">Browse podcast</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="main-top">
+                <div class="backward"></div>
+                <div class="forward"></div>
+                <button type="button" class="btn btn-light" id="Upgrade">Upgrade</button>
+                <button type="button" class="btn btn-dark" id="Install"><i class="fa-solid fa-circle-down" id="download"></i>Install App</button>
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="recent">
+                <h4>Recently played</h4>
+                <div class="card">
+                    <div class="card-image-container"></div>
+                    <div>Top 50 - Global</div>
+                    <p>Your daily update of the most played track</p>
+                </div>
+            </div>
+            <div class="trending">
+                <h5>Trending now near you</h5>
+                <div class="trending-grid">
+                    <div class="card" id="trending-grid-1">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                    <div class="card" id="trending-grid-2">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                    <div class="card" id="trending-grid-3">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                    <div class="card" id="trending-grid-4">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                    <div class="card" id="trending-grid-5">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                    <div class="card" id="trending-grid-6">
+                        <div class="card-image-container"></div>
+                        <div>Top 50 - Global</div>
+                        <p>Your daily update of the most played track</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="music-player">
+            <div id="music-player-left" class="bottom"></div>
+            <div id="music-player-center" class="bottom">
+                <div class="music-player-button">
+                    <div style="background-image: url(./assets/player_icon1.png);"></div>
+                    <div style="background-image: url(./assets/player_icon2.png);"></div>
+                    <div style="background-image: url(./assets/player_icon3.png);" id="play"></div>
+                    <div style="background-image: url(./assets/player_icon4.png);"></div>
+                    <div style="background-image: url(./assets/player_icon5.png);"></div>
+                </div>
+                <div class="music-player-control">
+                    <div>0:00</div>
+                    <div>
+                        <input type="range" class="form-range" min="0" max="213" step="1" id="customRange3">
+                    </div>
+                    <div>3:33</div>
+                </div>
+            </div>
+            <div id="music-player-right" class="bottom"></div>
+        </div>
+    </div>
+</body>
+</html>
